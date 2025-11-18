@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+0
+  /* Контейнер для карточек */
+  .container {
+    display: flex; /* выстраиваем в ряд */
+    flex-direction: row; /* по горизонтали */
+    gap: 10px; /* промежутки между карточками */
+    overflow-x: auto; /* горизонтальная прокрутка при необходимости */
+    padding: 10px;
+  }
+  /* Карточка */
+  .card {
+    flex-shrink: 0; /* чтобы не сжималась */
+    width: 200px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 10px;
+    box-sizing: border-box;
+  }
+  .card img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+  }
+  .name {
+    font-weight: bold;
+    margin-top: 8px;
+  }
+  .author {
+    font-style: italic;
+    font-size: 14px;
+  }
+  .price {
+    margin-top: 4px;
+  }
+
+
+    </style>
+</head>
+<body>
+    <div id="filims">
+
+    </div>
+    <div class="card">
+        <div class="img_block">
+            <img id="card_img" src="./1-1200x800.jpg" alt="">
+        </div>
+        <div class="content_block">
+            <h1 id="title"></h1>
+            <p id="price"></p>
+        </div>    
+    </div>
+
+
+    <script src="./script.js"></script>
+</body>
+</html>
